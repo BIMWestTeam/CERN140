@@ -1,5 +1,6 @@
-# NOVA B140 · PIC 3D phasage
+# NOVA B140 · CERN Meyrin
 
-Plan 3D de la logistique de chantier (phasage) — NOVA B140, CERN Meyrin.
+Pages publiques (GitHub Pages) :
 
-Page publique : https://bimwestteam.github.io/CERN140/
+- Accueil : https://bimwestteam.github.io/CERN140/
+- PIC 3D Phasage : https://bimwestteam.github.io/CERN140/PIC-3D-Phasage/
